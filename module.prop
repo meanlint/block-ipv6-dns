@@ -1,0 +1,6 @@
+id=block_ipv6_dns
+name=Block IPv6 DNS
+version=v1.1.0
+versionCode=110
+author=meanlint
+description=拦截非核心进程的 IPv6 53 端口出站与热点转发，防止 Android netd 逃逸到系统 IPv6 DNS（点击“操作”可免重启实时开关）
